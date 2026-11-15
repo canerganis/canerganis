@@ -1,30 +1,21 @@
-## Hi, I'm Can 👋 muhammetcanerganis@gmail.com
+## Muhammet Can Erganiş
 
-**Materials Engineer** working where **artificial intelligence meets materials science**.
+Materials engineer (METU, 2026) working where materials science meets AI. I build computational materials tools with AI coding agents and check every result against data.
 
-Alongside engineering, I work as an **AI Trainer**, helping shape how AI models reason,
-explain and stay honest. I bring the same mindset to metallurgy: models should show where
-their numbers come from and how far they can be trusted.
+[Google Scholar](https://scholar.google.com/citations?user=qQqpphwAAAAJ) · [ORCID](https://orcid.org/0009-0001-1397-6366) · [LinkedIn](https://www.linkedin.com/in/muhammet-can-erganis)
 
-### ⚒️ What I'm building
-**[Metalliksa](https://github.com/canerganis/Metalliksa)** is a local research workstation
-for laser powder-bed fusion (LPBF) and metallurgy:
-- Thermal and melt-pool solvers for metal additive manufacturing
-- CALPHAD thermodynamics and kinetics
-- Corrosion and fatigue screening
-- A traceable evidence registry: every result is labelled as measured,
-  validated, calibrated, literature estimate or screening only
+### Projects
 
-### 🔬 Interests
-AI for materials discovery · additive manufacturing · computational thermodynamics ·
-evidence-first engineering
+**[IsoShift](https://github.com/canerganis/isoshift)**: how replacing hydrogen with deuterium shifts polymorph stability. 220 inorganic polymorph pairs screened with MACE, ORB and MatterSim. Short-bond rule holds in 185 of 212 model evaluations. Judges' Star, 4th Open Scientific Intelligence (OSI) Hackathon. Preprint: [doi:10.26434/chemrxiv.15011133/v1](https://doi.org/10.26434/chemrxiv.15011133/v1)
 
-### 🛠️ Stack
+**[AI driven Science](https://github.com/canerganis/ai-driven-science)**: research harness where Codex and Claude Code propose, test and audit materials hypotheses under preregistration. A volume-corrected pair rule halves the shear constant error for random fcc alloys (4.22 to 1.89 GPa on 94 preregistered alloys).
 
-**AI / ML:** PyTorch · torchvision · segmentation-models-pytorch · scikit-learn · ONNX / ONNX Runtime · OpenCV · Albumentations
+**[Metalliksa](https://github.com/canerganis/metalliksa)**: research workstation for laser powder bed fusion. Thermal and melt pool solvers on GPU, CALPHAD and Scheil solidification, process windows, evidence-labelled results. About 4,000 tests, [doi:10.5281/zenodo.23233081](https://doi.org/10.5281/zenodo.23233081)
 
-**Materials & scientific computing:** pycalphad · NumPy · SciPy · xarray · SymEngine · Pint · Matplotlib · SPPARKS
+### Stack
 
-**Frontend & visualization:** TypeScript · React · Zustand · Three.js (React Three Fiber) · D3 · Recharts · Plotly · Tailwind CSS · Vite
+**Materials:** ML interatomic potentials (MACE, ORB, MatterSim), phonons, DFT (Quantum ESPRESSO), CALPHAD (pycalphad), ASE, phonopy, pymatgen
 
-**Backend & tooling:** Node.js · Express · Python · Pydantic · Prisma · Docker · ESLint
+**Software:** Python (NumPy, SciPy, pydantic), PyTorch, NVIDIA Warp, TypeScript, React, Node.js, GitHub Actions
+
+**AI:** Claude Code, Codex, MCP, multi-model review workflows
