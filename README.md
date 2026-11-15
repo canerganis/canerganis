@@ -12,6 +12,8 @@ Materials engineer (METU, 2026) working where materials science meets AI. I buil
 
 **[Metalliksa](https://github.com/canerganis/metalliksa)**: research workstation for laser powder bed fusion. Thermal and melt pool solvers on GPU, CALPHAD and Scheil solidification, process windows, evidence-labelled results. About 4,000 tests, [doi:10.5281/zenodo.23233081](https://doi.org/10.5281/zenodo.23233081)
 
+**[AKOR](https://github.com/canerganis/akor)**: runtime that packs many small agent jobs into one model call and validates every reply by job ID. 20 to 27 times fewer tokens than one call per job across Claude models, 192 of 192 jobs correct on Sonnet.
+
 ### Stack
 
 **Materials:** ML interatomic potentials (MACE, ORB, MatterSim), phonons, DFT (Quantum ESPRESSO), CALPHAD (pycalphad), ASE, phonopy, pymatgen
