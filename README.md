@@ -32,8 +32,6 @@ Labelled and reviewed robotics video data used to train AI models.
 **Undergraduate Research Assistant**, METU · Mar 2024 to Jun 2026<br>
 Zinc air batteries: zinc powder anodes, coatings against dendrite growth, SEM, XRD, discharge and self-discharge tests.
 
-**R&D Intern**, Europower · Jun to Jul 2024 · **Product Engineering Intern**, Ekstrametal · Aug to Sep 2023
-
 ### Education
 
 **BSc Metallurgical and Materials Engineering**, Middle East Technical University (METU) · 2020 to 2026
